@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KFC Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Location -->
+  <div class="location">
+    <span>📍 Allow location access for local store menu and promos</span>
+    <button id="set-location">Set Location</button>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🍗 KFC</div>
+    <nav>
+      <a href="#">Menu</a>
+      <a href="#">Deals</a>
+    </nav>
+    <div class="user-actions">
+      <a href="#">CLICK HERE TO CHECK YOUR CART ➡</a>
+      <span class="cart" onclick="openCart()">🛒</span>
+    </div>
+    <!-- ✅ Cart Summary -->
+    <div class="cart-summary" id="cart-summary">
+      🛒 Items: 0 | ₹0
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>DOUBLE DOWN BURGER</h1>
+      <p>All Chicken. No Bun.</p>
+      <button class="order-btn">Start Order</button>
+    </div>
+    <div class="hero-image">
+      <img src="img/Double Down Burger_Final.jpg" alt="Double Down Burger">
+    </div>
+  </section>
+
+  <!-- Menu Items -->
+  <section class="menu-section">
+    <h2>🍗 Popular Menu Items</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <img src="img/download.jpg" alt="Zinger Burger">
+        <h3>Zinger Burger</h3>
+        <p>₹149</p>
+        <button onclick="addToCart('Zinger Burger', 149)">Add to Cart</button>
+      </div>
+
+      <div class="menu-card">
+        <img src="img/download (1).jpg" alt="Popcorn Chicken">
+        <h3>Popcorn Chicken</h3>
+        <p>₹199</p>
+        <button onclick="addToCart('Popcorn Chicken', 199)">Add to Cart</button>
+      </div>
+
+      <div class="menu-card">
+        <img src="img/download (2).jpg" alt="Bucket Meal">
+        <h3>Bucket Meal</h3>
+        <p>₹499</p>
+        <button onclick="addToCart('Bucket Meal', 499)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Deals -->
+  <section class="promo-section">
+    <h2>🔥 Today's Deals</h2>
+    <div class="promo-items">
+      <div class="promo-card">
+        <img src="img/images.jpg" alt="Deal 1">
+        <h3>Family Feast</h3>
+        <p>Get a family meal for just ₹999!</p>
+        <button onclick="addToCart('Family Feast', 999)">Add to Cart</button>
+      </div>
+
+      <div class="promo-card">
+        <img src="img/download (3).jpg" alt="Deal 2">
+        <h3>Buy 1 Get 1 at ₹199</h3>
+        <p>Buy any burger and get another free!</p>
+        <button onclick="addToCart('big Burger', 199)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ✅ View Cart Panel -->
+  <div id="cart-panel" class="cart-panel">
+    <h2>Your Cart 🛒</h2>
+    <ul id="cart-items"></ul>
+    <p id="cart-total">Total: ₹0</p>
+    <button onclick="clearCart()">Clear Cart</button>
+    <button onclick="closeCart()">Close</button>
+  </div>
+
+  <!-- Script -->
+  <script src="script.js"></script>
+</body>
+</html>
